@@ -1,0 +1,4 @@
+baseURL = "https://yilmazdevop.github.io/tacettin-site/"
+locale = "tr"
+title = "Tacettin Yılmaz – IT & Network"
+theme = "PaperMod"
