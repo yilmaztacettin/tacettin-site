@@ -1,22 +1,22 @@
 +++
-title = "Hakkımda"
+title = "Über mich"
 ShowToc = false
 ShowReadingTime = false
 +++
 
-Merhaba, ben **Tacettin Yılmaz**. Almanya'da bir yazılım firmasında **sistem yöneticisi** olarak çalışıyorum.
+Hallo, ich bin **Tacettin Yılmaz** und arbeite als **Systemadministrator** bei einem Softwareunternehmen in Deutschland.
 
-Bu sitede kendi lab ortamımda denediğim projeleri ve öğrendiklerimi paylaşıyorum.
+Auf dieser Seite teile ich Projekte aus meinem eigenen Lab und Dinge, die ich dabei gelernt habe.
 
-## İlgi alanlarım
+## Schwerpunkte
 
-- **Sanallaştırma:** Proxmox VE, LXC, nested virtualization
-- **Ağ:** VLAN, routing, VPN (CCNA çalışıyorum)
-- **Linux:** Debian, Shell, sistem yönetimi
-- **Altyapı:** Active Directory, Exchange Online, Firewall, Cloud
+- **Virtualisierung:** Proxmox VE, LXC, Nested Virtualization
+- **Netzwerk:** VLAN, Routing, VPN (aktuell lerne ich für die CCNA)
+- **Linux:** Debian, Shell, Systemverwaltung
+- **Infrastruktur:** Active Directory, Exchange Online, Firewall, Cloud
 
-## Şu an üzerinde çalıştıklarım
+## Aktuelle Projekte
 
-- Proxmox homelab kurulumu
-- CCNA tekrarı (Cisco Packet Tracer ve Cisco Modeling Labs)
-- Bu web sitesi (Hugo + GitHub Pages)
+- Aufbau eines Proxmox-Homelabs
+- CCNA-Wiederholung mit Cisco Packet Tracer und Cisco Modeling Labs
+- Diese Website (Hugo + GitHub Pages)

@@ -1,5 +1,5 @@
 +++
-title = "Ara"
+title = "Suche"
 layout = "search"
-placeholder = "Yazılarda ara..."
+placeholder = "Beiträge durchsuchen..."
 +++

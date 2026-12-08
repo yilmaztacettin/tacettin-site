@@ -1,5 +1,6 @@
 baseURL = "https://yilmaztacettin.github.io/tacettin-site/"
-locale = "tr"
+locale = "de"
+defaultContentLanguage = "de"
 title = "Tacettin Yılmaz"
 theme = "PaperMod"
 
@@ -11,45 +12,24 @@ theme = "PaperMod"
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
 
-  [params.profileMode]
-    enabled = true
-    title = "Tacettin Yılmaz"
-    subtitle = "Systemadministrator · Proxmox · Netzwerk · Linux"
-    # Kendi fotoğrafını kullanmak için: static/images/profil.jpg koy ve alttaki satırı "images/profil.jpg" yap
-    imageUrl = "images/profil.svg"
-    imageTitle = "Tacettin Yılmaz"
-    imageWidth = 150
-    imageHeight = 150
-
-    [[params.profileMode.buttons]]
-      name = "Yazılar"
-      url = "posts/"
-    [[params.profileMode.buttons]]
-      name = "Hakkımda"
-      url = "about/"
-
   [[params.socialIcons]]
     name = "github"
     url = "https://github.com/yilmaztacettin"
-  # LinkedIn hesabın varsa alttaki 3 satırın başındaki # işaretlerini kaldır ve adresi yaz
-  # [[params.socialIcons]]
-  #   name = "linkedin"
-  #   url = "https://www.linkedin.com/in/LINKEDIN-ADIN/"
 
 [[menu.main]]
-  name = "Yazılar"
+  name = "Beiträge"
   url = "posts/"
   weight = 10
 [[menu.main]]
-  name = "Etiketler"
+  name = "Tags"
   url = "tags/"
   weight = 20
 [[menu.main]]
-  name = "Hakkımda"
+  name = "Über mich"
   url = "about/"
   weight = 30
 [[menu.main]]
-  name = "Ara"
+  name = "Suche"
   url = "search/"
   weight = 40
 
